@@ -2,7 +2,7 @@
 <!--
   Wobble — Datenschutzerklärung. Stand 2026-12-20, App-Version 1.0 (Projekt „Unwucht“, Repo ~/iOS-Apps/Unwucht).
   Keine Rechtsberatung. Aufbau wie Kugelregen. Werbung nur freiwillig (belohnte Videos), kein In-App-Kauf,
-  kein Game Center, keine iCloud, keine Mitteilungen, kein Server, kein Konto, keine Analyse.
+  iCloud-Sicherung (Schlüssel-Wert-Speicher) und Game Center seit 20.12.2026, keine Mitteilungen, kein Server, kein Konto, keine Analyse.
 
   ⚠️ Zusagen, die an Code hängen — vor Änderungen prüfen:
     1. Abschnitt 2: Spielstand unwucht.json (+ .bak) in Application Support, Spielprotokoll nur lokal.
@@ -50,7 +50,19 @@
   dazwischenschiebt, und keine Banner. Für <strong>personalisierte</strong>
   Werbung fragen wir vorher um Erlaubnis — über Googles Einwilligungsdialog und
   Apples Tracking-Abfrage.</p>
-  <p>Die App schickt keine Mitteilungen und nutzt weder iCloud noch Game Center.</p>
+  <p>Die App schickt keine Mitteilungen.</p>
+  <p><strong>iCloud-Sicherung (Apple):</strong> Ist in den Einstellungen „Spielstand in iCloud sichern“
+  eingeschaltet (Standard) und du bist mit deiner Apple-ID bei iCloud angemeldet, legt die App eine
+  <strong>Kopie deines Spielstands in deinem eigenen iCloud</strong> ab, damit du auf einem anderen Gerät
+  weiterspielen kannst. Gespeichert werden nur der Spielstand und die Spielzeit. Die Daten liegen bei Apple
+  in deinem iCloud-Konto, <strong>wir haben darauf keinen Zugriff</strong>. Schaltest du die Sicherung aus,
+  löscht die App die Kopie in iCloud. Rechtsgrundlage ist die Bereitstellung der von dir gewünschten Funktion
+  (Art. 6 Abs. 1 lit. b DSGVO).</p>
+  <p><strong>Game Center (Apple):</strong> Bist du auf dem Gerät bei Game Center angemeldet, meldet die App
+  einige Spielwerte an Apples Bestenlisten: insgesamt verdientes Spielgeld, schnellste Drehzahl, längster Lauf,
+  Zahl der Vitrinen und Ableger-Ringe. Sie erscheinen dort zusammen mit deinem Game-Center-Namen. Das
+  verarbeitet Apple nach seiner eigenen Datenschutzerklärung; wir sehen nur die Bestenlisten wie alle anderen
+  Spieler auch. Ohne Game-Center-Anmeldung wird nichts gesendet.</p>
 </div>
 
 <h3>1 · Verantwortlicher</h3>
@@ -155,8 +167,7 @@ Dritten ein und führen keine Reichweitenmessung durch.</p>
 
 <h3>8 · Was wir nicht tun</h3>
 <p>Wobble hat <strong>keinen eigenen Server</strong>, <strong>kein
-Konto</strong>, <strong>keine In-App-Käufe</strong>, <strong>kein Game
-Center</strong>, <strong>keine iCloud</strong>, <strong>keine Mitteilungen</strong> und <strong>keinen Analyse-
+Konto</strong>, <strong>keine In-App-Käufe</strong>, <strong>keine Mitteilungen</strong> und <strong>keinen Analyse-
 oder Absturzberichts-Dienst</strong>. Wir selbst erheben keine personenbezogenen
 Daten, geben keine weiter und verkaufen keine. Was Google im Rahmen der Werbung
 verarbeitet, steht in Abschnitt 4.</p>
